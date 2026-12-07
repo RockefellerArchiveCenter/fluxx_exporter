@@ -4,30 +4,30 @@ bcrypt==5.0.0
     # via paramiko
 beautifulsoup4==4.15.0
     # via -r requirements.in
-boto3==1.43.123
+boto3==1.44.15
     # via
     #   -r requirements.in
     #   moto
-botocore==1.43.123
+botocore==1.44.15
     # via
     #   -r requirements.in
     #   boto3
     #   moto
     #   s3transfer
-certifi==2026.10.23
+certifi==2026.11.20
     # via requests
 cffi==2.1.1
     # via
     #   cryptography
     #   pynacl
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 cryptography==50.0.2
     # via
     #   django-cryptography-5
     #   moto
     #   paramiko
-django==5.2.18
+django==5.2.19
     # via
     #   -r requirements.in
     #   django-appconf
@@ -44,7 +44,7 @@ jmespath==1.1.0
     #   botocore
 markupsafe==3.0.4
     # via werkzeug
-moto==5.2.5
+moto==5.2.6
     # via -r requirements.in
 paramiko==3.5.1
     # via
@@ -56,13 +56,13 @@ pycparser==3.12
     # via cffi
 pynacl==1.6.2
     # via paramiko
-pyrate-limiter==4.5.1
+pyrate-limiter==4.6.0
     # via requests-ratelimiter
 pysftp==0.2.9
     # via -r requirements.in
 python-dateutil==2.9.0.post0
     # via botocore
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via responses
 requests==2.34.2
     # via
@@ -80,9 +80,9 @@ s3transfer==0.19.3
     # via boto3
 six==1.17.0
     # via python-dateutil
-soupsieve==3.0.4
+soupsieve==4.1.3
     # via beautifulsoup4
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via django
 typing-extensions==4.16.0
     # via
